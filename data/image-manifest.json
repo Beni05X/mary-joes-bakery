@@ -1,0 +1,452 @@
+[
+  {
+    "id": "apple-pie",
+    "originalName": "Apple Pie.jpg",
+    "src": "/images/bakery/optimized/apple-pie.webp",
+    "width": 909,
+    "height": 614,
+    "originalWidth": 909,
+    "originalHeight": 614,
+    "bytes": 71536
+  },
+  {
+    "id": "baby-shower-cake",
+    "originalName": "Baby Shower Cake.jpg",
+    "src": "/images/bakery/optimized/baby-shower-cake.webp",
+    "width": 1440,
+    "height": 1508,
+    "originalWidth": 1440,
+    "originalHeight": 1508,
+    "bytes": 138898
+  },
+  {
+    "id": "big-cookie-flowers",
+    "originalName": "Big Cookie flowers.jpg",
+    "src": "/images/bakery/optimized/big-cookie-flowers.webp",
+    "width": 1440,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1800,
+    "bytes": 348586
+  },
+  {
+    "id": "big-cookie",
+    "originalName": "Big Cookie.jpg",
+    "src": "/images/bakery/optimized/big-cookie.webp",
+    "width": 1440,
+    "height": 1705,
+    "originalWidth": 1440,
+    "originalHeight": 1705,
+    "bytes": 327300
+  },
+  {
+    "id": "birthday-cake-blue",
+    "originalName": "Birthday Cake blue.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-blue.webp",
+    "width": 1440,
+    "height": 1740,
+    "originalWidth": 1440,
+    "originalHeight": 1740,
+    "bytes": 182160
+  },
+  {
+    "id": "birthday-cake-chispas",
+    "originalName": "Birthday Cake chispas.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-chispas.webp",
+    "width": 1440,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1800,
+    "bytes": 171238
+  },
+  {
+    "id": "birthday-cake-dulce-leche",
+    "originalName": "Birthday Cake dulce leche.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-dulce-leche.webp",
+    "width": 1440,
+    "height": 1536,
+    "originalWidth": 1440,
+    "originalHeight": 1536,
+    "bytes": 223370
+  },
+  {
+    "id": "birthday-cake-flowers",
+    "originalName": "birthday cake flowers.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-flowers.webp",
+    "width": 1440,
+    "height": 1684,
+    "originalWidth": 1440,
+    "originalHeight": 1684,
+    "bytes": 184204
+  },
+  {
+    "id": "birthday-cake-green",
+    "originalName": "Birthday Cake green.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-green.webp",
+    "width": 1440,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1800,
+    "bytes": 175490
+  },
+  {
+    "id": "birthday-cake-monos",
+    "originalName": "Birthday Cake moños.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-monos.webp",
+    "width": 1440,
+    "height": 1773,
+    "originalWidth": 1440,
+    "originalHeight": 1773,
+    "bytes": 183742
+  },
+  {
+    "id": "birthday-cake-music",
+    "originalName": "birthday cake music.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-music.webp",
+    "width": 778,
+    "height": 960,
+    "originalWidth": 778,
+    "originalHeight": 960,
+    "bytes": 68206
+  },
+  {
+    "id": "birthday-cake-perrito",
+    "originalName": "Birthday Cake perrito.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-perrito.webp",
+    "width": 1280,
+    "height": 1357,
+    "originalWidth": 1280,
+    "originalHeight": 1357,
+    "bytes": 171548
+  },
+  {
+    "id": "birthday-cake-pink-brillos",
+    "originalName": "Birthday Cake pink brillos.jpg",
+    "src": "/images/bakery/optimized/birthday-cake-pink-brillos.webp",
+    "width": 1440,
+    "height": 1541,
+    "originalWidth": 1440,
+    "originalHeight": 1541,
+    "bytes": 299398
+  },
+  {
+    "id": "birthday-cake",
+    "originalName": "Birthday Cake.jpg",
+    "src": "/images/bakery/optimized/birthday-cake.webp",
+    "width": 1440,
+    "height": 1738,
+    "originalWidth": 1440,
+    "originalHeight": 1738,
+    "bytes": 131378
+  },
+  {
+    "id": "browni-almendra",
+    "originalName": "browni almendra.jpg",
+    "src": "/images/bakery/optimized/browni-almendra.webp",
+    "width": 1440,
+    "height": 1078,
+    "originalWidth": 1440,
+    "originalHeight": 1078,
+    "bytes": 148646
+  },
+  {
+    "id": "brownie-con-berries",
+    "originalName": "Brownie con Berries.jpg",
+    "src": "/images/bakery/optimized/brownie-con-berries.webp",
+    "width": 872,
+    "height": 927,
+    "originalWidth": 872,
+    "originalHeight": 927,
+    "bytes": 157556
+  },
+  {
+    "id": "brownies-mini-pies",
+    "originalName": "Brownies & Mini Pies!.jpg",
+    "src": "/images/bakery/optimized/brownies-mini-pies.webp",
+    "width": 1440,
+    "height": 1259,
+    "originalWidth": 1440,
+    "originalHeight": 1259,
+    "bytes": 366602
+  },
+  {
+    "id": "cake-for-4",
+    "originalName": "Cake for 4!.jpg",
+    "src": "/images/bakery/optimized/cake-for-4.webp",
+    "width": 1356,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1911,
+    "bytes": 167384
+  },
+  {
+    "id": "cake-herseys",
+    "originalName": "cake herseys.jpg",
+    "src": "/images/bakery/optimized/cake-herseys.webp",
+    "width": 869,
+    "height": 952,
+    "originalWidth": 869,
+    "originalHeight": 952,
+    "bytes": 83320
+  },
+  {
+    "id": "cake-oreo",
+    "originalName": "cake oreo.jpg",
+    "src": "/images/bakery/optimized/cake-oreo.webp",
+    "width": 1440,
+    "height": 1577,
+    "originalWidth": 1440,
+    "originalHeight": 1577,
+    "bytes": 332254
+  },
+  {
+    "id": "cheesecake-de-tortuga",
+    "originalName": "Cheesecake de tortuga.jpg",
+    "src": "/images/bakery/optimized/cheesecake-de-tortuga.webp",
+    "width": 720,
+    "height": 900,
+    "originalWidth": 720,
+    "originalHeight": 900,
+    "bytes": 60808
+  },
+  {
+    "id": "cheesecake-frutos-rojos",
+    "originalName": "Cheesecake Frutos rojos..jpg",
+    "src": "/images/bakery/optimized/cheesecake-frutos-rojos.webp",
+    "width": 1281,
+    "height": 1405,
+    "originalWidth": 1281,
+    "originalHeight": 1405,
+    "bytes": 209198
+  },
+  {
+    "id": "chocolate-berries",
+    "originalName": "Chocolate & Berries.jpg",
+    "src": "/images/bakery/optimized/chocolate-berries.webp",
+    "width": 1440,
+    "height": 1543,
+    "originalWidth": 1440,
+    "originalHeight": 1543,
+    "bytes": 236408
+  },
+  {
+    "id": "cookies-cream-oreo",
+    "originalName": "Cookies & Cream Oreo.jpg",
+    "src": "/images/bakery/optimized/cookies-cream-oreo.webp",
+    "width": 1280,
+    "height": 1407,
+    "originalWidth": 1280,
+    "originalHeight": 1407,
+    "bytes": 121368
+  },
+  {
+    "id": "cookies-bombom-chocolate",
+    "originalName": "cookies bombom chocolate.jpg",
+    "src": "/images/bakery/optimized/cookies-bombom-chocolate.webp",
+    "width": 1440,
+    "height": 1439,
+    "originalWidth": 1440,
+    "originalHeight": 1439,
+    "bytes": 313384
+  },
+  {
+    "id": "cookies-m",
+    "originalName": "cookies m.jpg",
+    "src": "/images/bakery/optimized/cookies-m.webp",
+    "width": 1440,
+    "height": 1440,
+    "originalWidth": 1440,
+    "originalHeight": 1440,
+    "bytes": 289058
+  },
+  {
+    "id": "cupcakes-de-primera-comunion",
+    "originalName": "Cupcakes de Primera Comunión.jpg",
+    "src": "/images/bakery/optimized/cupcakes-de-primera-comunion.webp",
+    "width": 1440,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1800,
+    "bytes": 280824
+  },
+  {
+    "id": "cupcakes",
+    "originalName": "Cupcakes.jpg",
+    "src": "/images/bakery/optimized/cupcakes.webp",
+    "width": 830,
+    "height": 830,
+    "originalWidth": 830,
+    "originalHeight": 830,
+    "bytes": 51924
+  },
+  {
+    "id": "doggy-cupcakes",
+    "originalName": "Doggy Cupcakes.jpg",
+    "src": "/images/bakery/optimized/doggy-cupcakes.webp",
+    "width": 1356,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1911,
+    "bytes": 265264
+  },
+  {
+    "id": "easter-cupcakes",
+    "originalName": "Easter Cupcakes.jpg",
+    "src": "/images/bakery/optimized/easter-cupcakes.webp",
+    "width": 1440,
+    "height": 1388,
+    "originalWidth": 1440,
+    "originalHeight": 1388,
+    "bytes": 175976
+  },
+  {
+    "id": "engaged-cake",
+    "originalName": "Engaged Cake!.jpg",
+    "src": "/images/bakery/optimized/engaged-cake.webp",
+    "width": 1440,
+    "height": 1710,
+    "originalWidth": 1440,
+    "originalHeight": 1710,
+    "bytes": 117088
+  },
+  {
+    "id": "fruit-flower-cake",
+    "originalName": "Fruit & Flower Cake.jpg",
+    "src": "/images/bakery/optimized/fruit-flower-cake.webp",
+    "width": 1350,
+    "height": 1800,
+    "originalWidth": 1440,
+    "originalHeight": 1920,
+    "bytes": 252706
+  },
+  {
+    "id": "heart-birthday-cake",
+    "originalName": "Heart Birthday Cake.jpg",
+    "src": "/images/bakery/optimized/heart-birthday-cake.webp",
+    "width": 1440,
+    "height": 1709,
+    "originalWidth": 1440,
+    "originalHeight": 1709,
+    "bytes": 210590
+  },
+  {
+    "id": "key-lime-pie-individual",
+    "originalName": "Key Lime Pie individual.jpg",
+    "src": "/images/bakery/optimized/key-lime-pie-individual.webp",
+    "width": 1280,
+    "height": 960,
+    "originalWidth": 1280,
+    "originalHeight": 960,
+    "bytes": 49862
+  },
+  {
+    "id": "key-lime-pie",
+    "originalName": "Key Lime Pie.jpg",
+    "src": "/images/bakery/optimized/key-lime-pie.webp",
+    "width": 630,
+    "height": 564,
+    "originalWidth": 630,
+    "originalHeight": 564,
+    "bytes": 42398
+  },
+  {
+    "id": "mother-s-day-cake",
+    "originalName": "Mother’s Day cake.jpg",
+    "src": "/images/bakery/optimized/mother-s-day-cake.webp",
+    "width": 1319,
+    "height": 1319,
+    "originalWidth": 1319,
+    "originalHeight": 1319,
+    "bytes": 113460
+  },
+  {
+    "id": "primera-comunion",
+    "originalName": "Primera Comunión.jpg",
+    "src": "/images/bakery/optimized/primera-comunion.webp",
+    "width": 945,
+    "height": 1181,
+    "originalWidth": 945,
+    "originalHeight": 1181,
+    "bytes": 73142
+  },
+  {
+    "id": "pumpkin-pie",
+    "originalName": "pumpkin pie.jpg",
+    "src": "/images/bakery/optimized/pumpkin-pie.webp",
+    "width": 1249,
+    "height": 1232,
+    "originalWidth": 1249,
+    "originalHeight": 1232,
+    "bytes": 121456
+  },
+  {
+    "id": "rainbow-cake",
+    "originalName": "Rainbow Cake.jpg",
+    "src": "/images/bakery/optimized/rainbow-cake.webp",
+    "width": 1440,
+    "height": 1732,
+    "originalWidth": 1440,
+    "originalHeight": 1732,
+    "bytes": 156810
+  },
+  {
+    "id": "red-velvet-cupcake",
+    "originalName": "Red Velvet Cupcake.jpg",
+    "src": "/images/bakery/optimized/red-velvet-cupcake.webp",
+    "width": 1070,
+    "height": 1070,
+    "originalWidth": 1070,
+    "originalHeight": 1070,
+    "bytes": 72922
+  },
+  {
+    "id": "sleeping-beauty-cake",
+    "originalName": "Sleeping Beauty Cake.jpg",
+    "src": "/images/bakery/optimized/sleeping-beauty-cake.webp",
+    "width": 1440,
+    "height": 1779,
+    "originalWidth": 1440,
+    "originalHeight": 1779,
+    "bytes": 205006
+  },
+  {
+    "id": "strawberry-cream-brownie",
+    "originalName": "Strawberry & Cream Brownie.jpg",
+    "src": "/images/bakery/optimized/strawberry-cream-brownie.webp",
+    "width": 960,
+    "height": 1200,
+    "originalWidth": 960,
+    "originalHeight": 1200,
+    "bytes": 90416
+  },
+  {
+    "id": "sugar-free-berries-cream",
+    "originalName": "Sugar Free Berries & Cream.jpg",
+    "src": "/images/bakery/optimized/sugar-free-berries-cream.webp",
+    "width": 805,
+    "height": 844,
+    "originalWidth": 805,
+    "originalHeight": 844,
+    "bytes": 93858
+  },
+  {
+    "id": "sugar-free-berrys-cupcakes",
+    "originalName": "SUGAR FREE BERRYS CUPCAKES.jpg",
+    "src": "/images/bakery/optimized/sugar-free-berrys-cupcakes.webp",
+    "width": 1440,
+    "height": 1440,
+    "originalWidth": 1440,
+    "originalHeight": 1440,
+    "bytes": 186362
+  },
+  {
+    "id": "vasito-de-mango",
+    "originalName": "vasito de mango.jpg",
+    "src": "/images/bakery/optimized/vasito-de-mango.webp",
+    "width": 995,
+    "height": 1014,
+    "originalWidth": 995,
+    "originalHeight": 1014,
+    "bytes": 38760
+  }
+]

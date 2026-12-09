@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mary Joe's Bakery
 
-## Getting Started
+Sitio frontend en Next.js App Router, TypeScript, Tailwind CSS y Motion. Incluye inicio, catálogo, detalle de producto, pasteles personalizados, galería, nosotros, contacto y página 404. No utiliza backend ni base de datos.
 
-First, run the development server:
+## Desarrollo local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Verificaciones: `npx next typegen`, `npx tsc --noEmit`, `npx eslint .` y `npm run build`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Organización
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/`: rutas, layout, metadatos y estilos globales.
+- `components/layout/`: navegación y pie de página.
+- `components/sections/`: secciones de inicio y experiencias interactivas de las páginas.
+- `components/ui/`: piezas reutilizables, visor de fotografías y animación de entrada.
+- `data/catalog.ts`: 45 referencias fotográficas tipadas, categorías y productos relacionados.
+- `data/business.ts`: canales de contacto confirmados y campos pendientes.
+- `data/site.ts`: navegación y contenido editorial de inicio.
+- `data/image-manifest.json`: referencias normalizadas y dimensiones de las 45 fotos.
+- `types/`: contratos del contenido.
+- `lib/`: utilidades.
+- `public/images/bakery/Nueva carpeta/`: las 45 fotografías JPG originales y `logo.jpg`, sin cambios.
+- `public/images/bakery/optimized/`: las mismas 45 fotografías WebP con nombres normalizados y proporciones conservadas.
+- `public/images/bakery/logo-original.png`: copia del logotipo original con el fondo uniforme retirado, sin alterar el dibujo ni sus proporciones.
+- `scripts/`: preparación reproducible de imágenes, favicon y Open Graph.
 
-## Learn More
+Las fichas del catálogo son referencias visuales. Los diseños personalizados no implican disponibilidad inmediata. Los formularios validan datos y permiten revisarlos/copiar el resumen localmente; no envían ni guardan información.
 
-To learn more about Next.js, take a look at the following resources:
+## Antes de publicar
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Solicitar un archivo vectorial o PNG oficial del logotipo si la marca dispone de él; el encabezado y el favicon actuales parten de `logo.jpg` y pueden ganar nitidez con esa fuente.
+- Confirmar nombres comerciales, descripciones, formulación de los dos artículos identificados como «sin azúcar» en los nombres de archivo y disponibilidad.
+- Confirmar la historia institucional, teléfono, correo, dirección y horarios antes de publicarlos. El único canal externo confirmado es la página oficial de Facebook.
+- Configurar el dominio público antes de publicar para completar URLs absolutas de metadatos sociales.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+No se incluyen precios, base de datos, autenticación ni backend.
