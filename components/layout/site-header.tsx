@@ -19,7 +19,7 @@ export function SiteHeader() {
       <div className="announcement">
         <div className="shell announcement-inner">
           <span>{announcement.message}</span>
-          <a href={announcement.href} target="_blank" rel="noopener noreferrer">{announcement.linkLabel}<ArrowUpRight size={13} aria-hidden="true" /></a>
+          <a href={announcement.href}>{announcement.linkLabel}<ArrowUpRight size={13} aria-hidden="true" /></a>
         </div>
       </div>
       <div className="shell nav-inner">

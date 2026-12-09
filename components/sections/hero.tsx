@@ -4,30 +4,45 @@ import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { heroSlides } from "@/data/site";
 
 export function Hero() {
   const [active, setActive] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const loaded = useRef(heroSlides.map(() => false));
+  const requested = useRef<number | null>(null);
   const reducedMotion = useReducedMotion();
   const slide = heroSlides[active];
 
   useEffect(() => {
-    if (reducedMotion) return;
-    const interval = window.setInterval(() => setActive(current => (current + 1) % heroSlides.length), 6500);
+    if (reducedMotion || paused) return;
+    const interval = window.setInterval(() => setActive(current => {
+      const next = (current + 1) % heroSlides.length;
+      return loaded.current[next] ? next : current;
+    }), 6500);
     return () => window.clearInterval(interval);
-  }, [reducedMotion]);
+  }, [reducedMotion, paused]);
 
-  const changeSlide = (direction: number) => setActive(current => (current + direction + heroSlides.length) % heroSlides.length);
+  const changeSlide = (direction: number) => {
+    setPaused(true);
+    const next = (active + direction + heroSlides.length) % heroSlides.length;
+    if (loaded.current[next]) setActive(next);
+    else requested.current = next;
+  };
 
   return (
     <section className="hero" aria-roledescription="carrusel" aria-label="Presentación de Mary Joe's Bakery">
       <div className="hero-media">
-        <AnimatePresence mode="wait">
-          <motion.div key={slide.image.src} className="hero-image-wrap" initial={reducedMotion ? false : { opacity: 0, scale: 1.045 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: reducedMotion ? 0 : 0.9 }}>
-            <Image src={slide.image.src} alt={slide.image.alt} fill priority={active === 0} sizes="100vw" className="hero-image" />
-          </motion.div>
-        </AnimatePresence>
+        <motion.div className="hero-image-wrap" aria-hidden={active !== 0} initial={false} animate={{ scale: active === 0 && !reducedMotion ? 1.035 : 1 }} transition={{ duration: reducedMotion ? 0 : 7.2, ease: "linear" }}>
+          <Image src={heroSlides[0].image.src} alt={heroSlides[0].image.alt} fill priority sizes="100vw" className="hero-image hero-image--1" onLoad={() => { loaded.current[0] = true; if (requested.current === 0) { setActive(0); requested.current = null; } }} />
+        </motion.div>
+        {heroSlides.slice(1).map((item, offset) => {
+          const index = offset + 1;
+          return <motion.div key={item.image.src} className="hero-image-wrap" aria-hidden={index !== active} initial={false} animate={{ opacity: index === active ? 1 : 0, scale: index === active && !reducedMotion ? 1.035 : 1 }} transition={{ opacity: { duration: reducedMotion ? 0 : .85 }, scale: { duration: reducedMotion ? 0 : 7.2, ease: "linear" } }} style={{ zIndex: 1 }}>
+            <Image src={item.image.src} alt={item.image.alt} fill loading="eager" sizes="100vw" className={`hero-image hero-image--${index + 1}`} onLoad={() => { loaded.current[index] = true; if (requested.current === index) { setActive(index); requested.current = null; } }} />
+          </motion.div>;
+        })}
       </div>
       <div className="hero-shade" />
       <div className="shell hero-content" aria-live="polite">

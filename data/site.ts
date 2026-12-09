@@ -4,11 +4,10 @@ import { photo } from "@/data/photos";
 
 export const facebookUrl = business.facebookUrl;
 
-// Sustituir por datos comerciales confirmados por la marca.
 export const announcement = {
-  message: "¿Tienes una celebración en mente? Conversemos sobre tu idea.",
-  linkLabel: "Escríbenos en Facebook",
-  href: facebookUrl,
+  message: "Mary Joe's Bakery · San Pedro Garza García, Nuevo León",
+  linkLabel: `Llámanos: ${business.phone}`,
+  href: business.phoneHref,
 };
 
 export const navigation: NavItem[] = [
@@ -26,21 +25,21 @@ export const heroSlides: HeroSlide[] = [
     title: "Momentos que merecen",
     accent: "algo extraordinario.",
     description: "Una invitación a celebrar con sabores, detalles y una presentación hecha para recordar.",
-    image: photo("chocolate-berries", "Pastel de chocolate con fresas y frutos rojos de Mary Joe's Bakery"),
+    image: { src: "/images/hero-01.webp", width: 1920, height: 900, alt: "Repostería artesanal de Mary Joe's Bakery sobre mantel rojo" },
   },
   {
     eyebrow: "El arte de celebrar",
     title: "Dulces detalles para",
     accent: "cada ocasión.",
     description: "Explora ideas de repostería para compartir, regalar o convertir un día especial en un recuerdo.",
-    image: photo("cheesecake-frutos-rojos", "Cheesecake con frutos rojos de Mary Joe's Bakery"),
+    image: { src: "/images/hero-02.webp", width: 1920, height: 900, alt: "Cupcakes decorados de Mary Joe's Bakery" },
   },
   {
     eyebrow: "Una pausa deliciosa",
     title: "Pequeños placeres,",
     accent: "grandes recuerdos.",
     description: "Inspírate con una selección visual de pasteles y delicias de inspiración artesanal.",
-    image: photo("cake-oreo", "Pastel decorado con galletas de chocolate de Mary Joe's Bakery"),
+    image: { src: "/images/hero-03.webp", width: 1920, height: 900, alt: "Postres cubiertos de chocolate de Mary Joe's Bakery" },
   },
 ];
 

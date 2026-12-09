@@ -12,6 +12,7 @@ export function CatalogCard({ product, index }: { product: BakeryProduct; index?
     </Link>
     <div className="catalog-card-meta"><span>{getCategoryLabel(product.category)}</span>{index !== undefined && <span>{String(index + 1).padStart(2, "0")}</span>}</div>
     <h3><Link href={`/catalogo/${product.slug}`}>{product.name}</Link></h3>
+    <p className="catalog-card-description">{product.description}</p>
     <Link href={`/catalogo/${product.slug}`} className="catalog-card-link">Conocer más <ArrowUpRight size={16} aria-hidden="true" /></Link>
   </article>;
 }

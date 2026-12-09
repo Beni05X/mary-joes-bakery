@@ -66,6 +66,28 @@ const entries: Entry[] = [
 const photos = new Map(imageManifest.map((photo) => [photo.id, photo]));
 const featuredIds = new Set(["chocolate-berries", "cheesecake-frutos-rojos", "cake-oreo", "fruit-flower-cake", "red-velvet-cupcake", "brownie-con-berries"]);
 
+// Sugerencias deducidas de los nombres originales, no de la cobertura ni de la decoración.
+const flavorsFromFilenames: Record<string, string> = {
+  "apple-pie": "Manzana",
+  "birthday-cake-dulce-leche": "Dulce de leche",
+  "browni-almendra": "Chocolate y almendra",
+  "brownie-con-berries": "Chocolate y frutos rojos",
+  "cake-herseys": "Chocolate",
+  "cake-oreo": "Galleta Oreo",
+  "cheesecake-frutos-rojos": "Frutos rojos",
+  "chocolate-berries": "Chocolate y frutos rojos",
+  "cookies-cream-oreo": "Galleta Oreo",
+  "cookies-bombom-chocolate": "Chocolate",
+  "key-lime-pie-individual": "Lima o limón",
+  "key-lime-pie": "Lima o limón",
+  "pumpkin-pie": "Calabaza",
+  "red-velvet-cupcake": "Red Velvet",
+  "strawberry-cream-brownie": "Fresa y crema",
+  "sugar-free-berries-cream": "Frutos rojos",
+  "sugar-free-berrys-cupcakes": "Frutos rojos",
+  "vasito-de-mango": "Mango",
+};
+
 export const products: BakeryProduct[] = entries.map(([id, name, category, customKind]) => {
   const photo = photos.get(id);
   if (!photo) throw new Error(`Falta la fotografía ${id}`);
@@ -81,6 +103,9 @@ export const products: BakeryProduct[] = entries.map(([id, name, category, custo
     description: kind === "custom-design"
       ? `Este diseño de ${name.toLowerCase()} es una referencia visual de un trabajo de Mary Joe's Bakery. Consulta una propuesta adaptada a tu celebración.`
       : `Fotografía de ${name.toLowerCase()} de Mary Joe's Bakery. Consulta sus características y disponibilidad directamente con la marca.`,
+    flavor: flavorsFromFilenames[id]
+      ? { label: flavorsFromFilenames[id], source: "filename" }
+      : { label: "Consultar sabores disponibles", source: "unconfirmed" },
     featured: featuredIds.has(id),
     kind,
   };

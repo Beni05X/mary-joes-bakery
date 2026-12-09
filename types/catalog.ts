@@ -16,6 +16,10 @@ export interface BakeryProduct {
   image: BakeryImage;
   additionalImages: BakeryImage[];
   description: string;
+  flavor: {
+    label: string;
+    source: "filename" | "visual" | "unconfirmed";
+  };
   featured: boolean;
   kind: "catalog-reference" | "custom-design";
 }
