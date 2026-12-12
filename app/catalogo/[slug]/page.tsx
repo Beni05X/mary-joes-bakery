@@ -8,7 +8,7 @@ import { CatalogCard } from "@/components/ui/catalog-card";
 import { ProductPhotoViewer } from "@/components/sections/product-photo-viewer";
 import { business } from "@/data/business";
 import { getCategoryLabel, getProduct, getRelatedProducts, products } from "@/data/catalog";
-import { createEmailDraft } from "@/lib/contact";
+import { createEmailDraft, createWhatsAppLink } from "@/lib/contact";
 
 export function generateStaticParams() {
   return products.map(product => ({ slug: product.slug }));
@@ -56,6 +56,7 @@ async function ProductContent({ params }: { params: Promise<{ slug: string }> })
           : "La fotografía muestra una referencia del producto. Confirma detalles y disponibilidad directamente con la marca."}</p>
         {product.category === "sugar-free" && <p className="product-detail-note">La identificación “sin azúcar” procede del nombre del archivo. Confirma la formulación directamente con la marca.</p>}
         <a className="action-link action-link--solid" href={createEmailDraft("Consulta sobre " + product.name)}>Solicitar información por correo <ArrowUpRight size={17} aria-hidden="true" /></a>
+        <a className="detail-secondary-contact" href={createWhatsAppLink(`Hola, Mary Joe's Bakery. Me gustaría recibir información sobre ${product.name}.`)} target="_blank" rel="noopener noreferrer">O consultar por WhatsApp <ArrowUpRight size={15} aria-hidden="true" /></a>
         <a className="detail-secondary-contact" href={business.facebookUrl} target="_blank" rel="noopener noreferrer">O escribir por Facebook <ArrowUpRight size={15} aria-hidden="true" /></a>
         <Link className="detail-back" href="/catalogo"><ArrowLeft size={16} aria-hidden="true" /> Regresar al catálogo</Link>
       </div>

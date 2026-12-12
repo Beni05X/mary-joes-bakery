@@ -18,7 +18,7 @@
 .inner-hero-copy h1 em, .custom-page-hero h1 em, .gallery-page-title h1 em, .contact-page-hero h1 em { color: var(--vanilla); font-weight: 400; }
 .inner-hero-copy p { max-width: 540px; margin: 23px 0 40px; color: #e8d6c8; font-size: 15px; line-height: 1.85; }
 .hero-index { margin-top: auto; font-size: 10px; font-weight: 700; letter-spacing: .18em; color: var(--vanilla); }
-.inner-hero-photo { display: flex; align-items: center; justify-content: center; margin-right: calc((min(100vw - 80px, 1320px) - 100vw) / 2); background: #2c1310; overflow: hidden; }
+.inner-hero-photo { display: flex; align-items: center; justify-content: center; margin-right: calc((min(100vw - clamp(38px, 5vw, 160px), 3200px) - 100vw) / 2); background: #2c1310; overflow: hidden; }
 .inner-hero-photo img { width: 100%; height: 600px; object-fit: contain; }
 .editorial-heading h2, .gallery-filter-top h2, .contact-methods-head h2, .related-heading h2 { margin: 17px 0 0; font-family: var(--font-playfair), Georgia, serif; font-size: clamp(40px, 4vw, 61px); font-weight: 500; letter-spacing: -.045em; line-height: 1.12; }
 .editorial-heading p, .contact-methods-head p { max-width: 560px; margin: 17px 0 0; color: #715748; font-size: 15px; line-height: 1.8; }
@@ -381,4 +381,89 @@
   .gallery-statement p { margin-top: 12px; }
   .review-actions .action-link { width: 100%; }
   .review-email { width: 100%; }
+}
+
+/* Fluid interior pages */
+.breadcrumbs, .hero-index, .catalog-toolbar-title, .catalog-results-bar p, .catalog-results-bar button,
+.catalog-card-meta, .catalog-card-link, .product-viewer-main span, .product-flavor span,
+.gallery-total, .contact-method-card > span, .contact-location-aside > span { font-size: var(--text-label); }
+.inner-hero-copy h1, .custom-page-hero h1, .gallery-page-title h1, .about-page-hero h1, .contact-page-hero h1, .product-detail-copy h1, .not-found-page h1 { font-size: var(--text-hero); }
+.editorial-heading h2, .gallery-filter-top h2, .contact-methods-head h2, .related-heading h2,
+.custom-intro h2, .about-manifesto h2, .about-editorial h2, .about-celebration h2, .about-page-cta h2, .form-section-copy h2,
+.contact-location-grid h2 { font-size: var(--text-section); }
+.inner-hero-copy p, .editorial-heading p, .custom-page-hero p, .custom-intro p,
+.about-manifesto p, .about-celebration p, .about-editorial p, .about-page-hero p,
+.contact-page-hero p, .contact-methods-head p, .contact-location-grid > div:first-child > p,
+.product-detail-copy p, .form-section-copy p, .not-found-page p { font-size: var(--text-body); line-height: 1.7; }
+.inner-hero-copy p, .custom-page-hero p, .about-page-hero p, .contact-page-hero p,
+.product-detail-copy p, .form-section-copy p { max-width: 62ch; }
+.catalog-search { width: min(100%, 520px); min-height: 54px; }
+.catalog-search input, .field input, .field select, .field textarea { font-size: var(--text-body); }
+.filter-list button, .catalog-disclaimer, .catalog-card-description, .product-detail-note,
+.product-flavor p, .detail-secondary-contact, .detail-back, .occasion-card p,
+.process-grid p, .form-privacy, .review-note, .review-panel > p,
+.review-panel dl > div, .contact-method-card p, .contact-method-card strong,
+.contact-location-aside small, .contact-side-note { font-size: var(--text-secondary); }
+.catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(38px, 2.5vw, 70px) clamp(20px, 1.4vw, 42px); }
+.catalog-card h3 { font-size: var(--text-product); min-height: 2.4em; }
+.catalog-card-description { line-height: 1.65; }
+.product-detail { gap: clamp(50px, 6vw, 180px); }
+.product-viewer-main img { max-height: min(75vh, 1000px); }
+.product-flavor strong, .occasion-card h3, .process-grid h3 { font-size: clamp(1.5rem, 1.3rem + .45vw, 2rem); }
+.lightbox-image { width: min(calc(100vw - 140px), 1800px); height: min(calc(100dvh - 120px), 1300px); }
+.lightbox-caption { width: min(calc(100% - 140px), 1800px); }
+.occasion-grid { gap: clamp(18px, 1.2vw, 32px); }
+.occasion-image { height: auto; aspect-ratio: 1 / 1.05; }
+.design-grid { gap: clamp(14px, 1vw, 30px); }
+.design-item a { height: clamp(330px, 22vw, 540px); }
+.inquiry-form-wrap { padding: clamp(30px, 2.5vw, 60px); }
+.field label, .review-facebook { font-size: var(--text-secondary); }
+.field input, .field select { min-height: 52px; }
+.gallery-hero-collage { height: clamp(410px, 26vw, 680px); gap: clamp(13px, 1vw, 28px); }
+.masonry-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 1vw, 28px); }
+.masonry-overlay { font-size: var(--text-secondary); }
+.contact-method-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 1.4vw, 36px); }
+.contact-method-card { min-width: 0; padding: clamp(26px, 2vw, 44px); }
+.contact-method-card h3 { font-size: var(--text-product); }
+.contact-whatsapp-icon { width: 26px; height: 26px; color: var(--red-velvet); }
+
+@media (min-width: 1600px) {
+  .catalog-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .masonry-gallery { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .inner-hero-grid, .contact-hero-grid { min-height: clamp(610px, 42vw, 880px); }
+  .inner-hero-photo img { height: min(42vw, 880px); }
+}
+@media (min-width: 2250px) {
+  .catalog-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .masonry-gallery { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+@media (min-width: 3000px) {
+  .catalog-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+@media (max-width: 1299px) {
+  .masonry-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .contact-method-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 999px) {
+  .masonry-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .inner-hero-photo { margin-right: 0; }
+  .contact-method-card:last-child { grid-column: auto; }
+}
+@media (max-width: 700px) {
+  .catalog-grid, .contact-method-grid { grid-template-columns: 1fr; }
+  .inner-hero-copy h1, .custom-page-hero h1, .gallery-page-title h1, .about-page-hero h1, .contact-page-hero h1, .product-detail-copy h1, .not-found-page h1 { font-size: clamp(3rem, 10vw, 4.25rem); }
+  .occasion-image { aspect-ratio: 1 / 1.15; }
+  .design-item a { height: 260px; }
+  .design-item--1 a, .design-item--6 a { height: 325px; }
+  .gallery-hero-collage { height: auto; gap: 8px; }
+  .lightbox-image { width: calc(100vw - 24px); height: calc(100dvh - 170px); }
+  .lightbox-caption { width: calc(100% - 130px); }
+}
+@media (max-width: 400px) {
+  .masonry-gallery { grid-template-columns: 1fr; }
+  .design-item a { height: 220px; }
+  .design-item--1 a, .design-item--6 a { height: 280px; }
 }

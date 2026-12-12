@@ -1,8 +1,12 @@
+const commercialNumber = "528122014297";
+
 export const business = {
   name: "Mary Joe's Bakery",
   facebookUrl: "https://www.facebook.com/maryjoesbakery/",
-  phone: "81 2201 4297",
-  phoneHref: "tel:+528122014297",
+  phone: "+52 81 2201 4297",
+  phoneHref: `tel:+${commercialNumber}`,
+  whatsappNumber: commercialNumber,
+  whatsappMessage: "Hola, Mary Joe's Bakery. Me gustaría recibir información sobre sus productos y pasteles.",
   email: "m.pozas@hotmail.com",
   emailHref: "mailto:m.pozas@hotmail.com",
   address: "Missouri 506 Ote., Col. Del Valle, C.P. 66220, San Pedro Garza García, Nuevo León, México",
